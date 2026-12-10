@@ -1,0 +1,47 @@
+id;ru;en;tr
+KEY_START;Старт;Start;Başla
+KEY_UPGRADE;Улучшить: ;Upgrade: ;Yükselt: 
+KEY_AD_BUTTON;+1 за\nРекламу;+1 for\nAd;Reklamla\n+1
+KEY_LOCKED;Заблокировано;Locked;Kilitli
+KEY_OPEN;Открыть: ;Unlock: ;Aç: 
+KEY_TAKEN;[ ВЗЯТО ];[ EQUIPPED ];[ KUŞANILDI ]
+KEY_MAX;МАКС;MAX;MAKS
+KEY_SURVIVAL_TIME;ВРЕМЯ ВЫЖИВАНИЯ: ;SURVIVAL TIME: ;HAYATTA KALMA SÜRESİ: 
+KEY_BEST_RECORD;ЛУЧШИЙ РЕКОРД: ;BEST RECORD: ;EN İYİ SKOR:
+KEY_GET_VIA_AD;Получить за рекламу;Get via Ad;Reklamla Al
+KEY_GAME_TITLE;GTA 7;GTA 7;GTA 7
+KEY_MENU_WEAPONS;Оружие;Weapons;Silahlar
+KEY_MENU_SKILLS;Навыки;Skills;Yetenekler
+KEY_MENU_EXIT;Выйти;Exit;Çıkış
+KEY_SHOP_TITLE;Магазин Оружия;Weapon Shop;Silah Mağazası
+KEY_SHOP_BACK;Обратно;Back;Geri
+KEY_DESC_PISTOL;Пистолет - Базовое\nточное оружие.\nСтреляет одиночными,\nно качается дешевле всех.;Pistol - Base\naccurate weapon.\nShoots single bullets,\nbut cheapest to upgrade.;Tabanca - Temel\nisabetli silah.\nTek tek ateş eder,\nama en ucuz yükseltilendir.
+KEY_DESC_SMG;Автомат - Бешеная\nскорострельность. Выпускает\nлавину пуль и\nидеально косит толпу.;Submachine - Crazy\nrate of fire. Unleashes\nan avalanche of bullets\nand mows down crowds.;Tüfek - Çılgın\nateş hızı. Bir mermi\nçığı salıverir ve\nkalabalıkları biçer.
+KEY_DESC_SHOTGUN;Дробовик - Разрывной\nурон вблизи.\nВыплевывает снаряды веером\nи останавливает танки.;Shotgun - Explosive\ndamage up close.\nSpits shells in a fan\nand stops tanks.;Pompalı - Yakından\npatlayıcı hasar.\nMermileri yelpaze gibi\npüskürtür ve tankları durdurur.
+KEY_SKILL_PIERCING;Пробитие;Piercing;Delme
+KEY_SKILL_CRIT;Криты;Crits;Kritikler
+KEY_SKILL_EVASION;Уклонение;Evasion;Sıyrılma
+KEY_SKILL_SPEED;Скорость бега;Movement Speed;Koşu Hızı
+KEY_SKILL_VAMPIRE;Вампиризм;Vampirism;Vampirlik
+KEY_SKILL_GOLD;Золотая жила;Gold Mine;Altın Madeni
+KEY_SKILL_MAGNET;Магнит;Magnet;Mıknatıs
+KEY_SKILLS_TITLE;Навыки;Skills;Yetenekler
+KEY_DESC_PIERCING;Пробитие – Пули шьют толпу насквозь\n(+1 пробитый враг за уровень).;Piercing – Bullets shoot through crowds\n(+1 pierced enemy per level).;Delme – Mermiler kalabalığı delip geçer\n(Seviye başına +1 delinen düşman).
+KEY_DESC_CRIT;Криты – Дает шанс\nнанести двойной урон пулей\n(+6% к шансу за уровень).;Crits – Gives a chance\nto deal double bullet damage\n(+6% chance per level).;Kritikler – Mermiyle çift hasar\nverme şansı tanır\n(Seviye başına +%6 şans).
+KEY_DESC_EVASION;Уклонение – Шанс полностью заблокировать\nукус зомби без потери ХП\n(+6% к шансу за уровень).;Evasion – Chance to completely block\na zombie bite without losing HP\n(+6% chance per level).;Sıyrılma – HP kaybetmeden zombi\nısırığını tamamen engelleme şansı\n(Seviye başına +%6 şans).
+KEY_DESC_SPEED;Скорость бега – Навсегда\nускоряет бег персонажа\n(+20 к скорости за уровень).;Movement Speed – Permanently\nspeeds up character running\n(+20 speed per level).;Koşu Hızı – Karakterin koşmasını\nkalıcı olarak hızlandırır\n(Seviye başına +20 hız).
+KEY_DESC_VAMPIRE;Вампиризм – Восстанавливает здоровье\nза каждый совершенный килл\n(+1 ХП за уровень).;Vampirism – Restores health\nfor every kill made\n(+1 HP per level).;Vampirlik – Yapılan her leş için\ncanı yeniler\n(Seviye başına +1 HP).
+KEY_DESC_GOLD;Золотая жила – Дает\nбольше кристаллов при подборе с земли\n(+1 камушек за уровень).;Gold Mine – Gives\nmore crystals when picked up\n(+1 crystal per level).;Altın Madeni – Yerden toplarken\ndaha fazla kristal verir\n(Seviye başına +1 taş).
+KEY_DESC_MAGNET;Магнит – Увеличивает радиус сбора\n(+30 пикселей за уровень).\nНа 5-м уровне кристаллы\nсобираются автоматически.;Magnet – Increases collection radius\n(+30 pixels per level).\nAt level 5, crystals\nare collected automatically.;Mıknatıs – Toplama yarıçapını artırır\n(Seviye başına +30 piksel).\n5. seviyede kristaller\notomatik olarak toplanır.
+KEY_LOADING;Загрузка...;Loading...;Yükleniyor...
+KEY_SURVIVAL_TIME;Время выживания: ;Survival time: ;Hayatta kalma süresi: 
+KEY_BEST_RECORD;Лучший рекорд: ;Best record: ;En iyi skor: 
+KEY_GAME_OVER;Игра окончена;Game Over;Oyun Bitti
+KEY_BTN_RESTART;Заново;Restart;Tekrar
+KEY_AD_TITLE;Реклама;Ad;Reklam
+KEY_BTN_HOME;Домой;Home;Ana Sayfa
+KEY_DIFFICULTY;Сложность: ;Difficulty: ;Zorluk: 
+KEY_NEXT_WAVE; | До следующей: ; | Next in: ; | Sıradaki: 
+KEY_PAUSE_TITLE;Пауза;Pause;Duraklat
+KEY_BTN_RESUME;Продолжить;Resume;Devam Et
+KEY_BTN_MENU;Меню;Menu;Menü

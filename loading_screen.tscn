@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://ch0ekq2docn8d"]
+
+[ext_resource type="Script" uid="uid://jek753tjww37" path="res://loading_screen.gd" id="1_htrc2"]
+[ext_resource type="Texture2D" uid="uid://iispbqpksl06" path="res://assets/Gao the Arsonist (SLUDGEBATH) (1).jpg" id="2_weff3"]
+[ext_resource type="FontFile" uid="uid://d85k5icgxuiy" path="res://assets/MainGameFont.otf" id="3_weff3"]
+
+[node name="LoadingScreen" type="Control" unique_id=1246458089]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1280.0
+offset_bottom = 720.0
+script = ExtResource("1_htrc2")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=87678931]
+layout_mode = 0
+offset_top = -1.0
+offset_right = 1280.0
+offset_bottom = 720.0
+texture = ExtResource("2_weff3")
+
+[node name="Label" type="Label" parent="." unique_id=860707679]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -639.0
+offset_top = -360.0
+offset_right = 639.0
+offset_bottom = 360.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_weff3")
+theme_override_font_sizes/font_size = 178
+text = "KEY_LOADING"
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true

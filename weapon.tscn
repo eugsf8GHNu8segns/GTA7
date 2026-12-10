@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://devpbol6gfd7k"]
+
+[ext_resource type="Script" uid="uid://dhemkkrfy6cts" path="res://weapon.gd" id="1_3fy1u"]
+[ext_resource type="PackedScene" uid="uid://cj5m0m26blfrb" path="res://bullet.tscn" id="2_blkwi"]
+[ext_resource type="Texture2D" uid="uid://fgi5v7k868x8" path="res://assets/GunsPack/Guns/Luger.png" id="3_ymrta"]
+[ext_resource type="Texture2D" uid="uid://2wjvbjtdas1d" path="res://assets/GunsPack/Guns/AK47.png" id="4_iymim"]
+[ext_resource type="Texture2D" uid="uid://cb5d371l0pf1m" path="res://assets/GunsPack/Guns/SawedOffShotgun.png" id="5_w0tex"]
+[ext_resource type="Texture2D" uid="uid://dym7kv0rjpn7u" path="res://assets/muzzle.png" id="6_blkwi"]
+
+[node name="Weapon" type="Node2D" unique_id=868513376]
+position = Vector2(6, 0)
+script = ExtResource("1_3fy1u")
+bullet_scene = ExtResource("2_blkwi")
+weapon_images = Array[Texture2D]([ExtResource("3_ymrta"), ExtResource("4_iymim"), ExtResource("5_w0tex")])
+
+[node name="WeaponSprite" type="Sprite2D" parent="." unique_id=1865645229]
+texture_filter = 1
+position = Vector2(19, 3)
+scale = Vector2(0.8850001, 0.8850001)
+texture = ExtResource("3_ymrta")
+
+[node name="ShootTimer" type="Timer" parent="." unique_id=1459988997]
+one_shot = true
+autostart = true
+
+[node name="MuzzlePistol" type="Marker2D" parent="." unique_id=264086256]
+position = Vector2(26, 0)
+
+[node name="FlashPistol" type="Sprite2D" parent="MuzzlePistol" unique_id=443634995]
+visible = false
+texture_filter = 1
+position = Vector2(6.9999995, -2.3841858e-07)
+scale = Vector2(0.008422854, 0.008422854)
+texture = ExtResource("6_blkwi")
+
+[node name="MuzzleSMG" type="Marker2D" parent="." unique_id=306923159]
+position = Vector2(29, 0)
+
+[node name="FlashSMG" type="Sprite2D" parent="MuzzleSMG" unique_id=1860601885]
+visible = false
+texture_filter = 1
+position = Vector2(6.9999995, 2.842171e-14)
+scale = Vector2(0.008422854, 0.008422854)
+texture = ExtResource("6_blkwi")
+
+[node name="MuzzleShotgun" type="Marker2D" parent="." unique_id=1596324756]
+position = Vector2(29, 0)
+
+[node name="FlashShotgun" type="Sprite2D" parent="MuzzleShotgun" unique_id=147473960]
+visible = false
+texture_filter = 1
+position = Vector2(6.9999995, -2.3841858e-07)
+scale = Vector2(0.008422854, 0.008422854)
+texture = ExtResource("6_blkwi")

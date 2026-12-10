@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://c3amwbvuuegae"]
+
+[ext_resource type="Texture2D" uid="uid://bdi50lqp4pl28" path="res://assets/items/zelenui.png" id="1_200vn"]
+[ext_resource type="Script" uid="uid://dqve1kvbst82a" path="res://crystal.gd" id="1_nmoc2"]
+[ext_resource type="Texture2D" uid="uid://c3egmcnx4m23w" path="res://assets/items/neom.png" id="3_c8x7k"]
+[ext_resource type="Texture2D" uid="uid://bytuj0x1nmled" path="res://assets/items/red.png" id="4_oe4af"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_bhunq"]
+radius = 204.7619
+height = 409.5238
+
+[node name="Crystal" type="Area2D" unique_id=1634308277]
+z_index = 15
+scale = Vector2(0.21, 0.21)
+script = ExtResource("1_nmoc2")
+crystal_textures = Array[Texture2D]([ExtResource("1_200vn"), ExtResource("3_c8x7k"), ExtResource("4_oe4af")])
+
+[node name="CrystalSprite" type="Sprite2D" parent="." unique_id=1415892537]
+texture = ExtResource("1_200vn")
+
+[node name="CrystalCollision" type="CollisionShape2D" parent="." unique_id=376349213]
+shape = SubResource("CapsuleShape2D_bhunq")

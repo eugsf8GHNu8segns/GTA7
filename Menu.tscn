@@ -1,0 +1,86 @@
+[gd_scene format=3 uid="uid://eehsm4yr5r6m"]
+
+[ext_resource type="Script" uid="uid://dy5v458cmhcf6" path="res://menu.gd" id="1_ylpcl"]
+[ext_resource type="Texture2D" uid="uid://iispbqpksl06" path="res://assets/Gao the Arsonist (SLUDGEBATH) (1).jpg" id="2_ylpcl"]
+[ext_resource type="FontFile" uid="uid://d85k5icgxuiy" path="res://assets/MainGameFont.otf" id="3_ylpcl"]
+[ext_resource type="Texture2D" uid="uid://byqag4puw7yfv" path="res://assets/Снимок экрана 2026-12-10 022309-fotor-bg-remover-202612102245.png" id="4_cx167"]
+
+[node name="Menu" type="Node2D" unique_id=1630361155]
+script = ExtResource("1_ylpcl")
+
+[node name="BackGround" type="TextureRect" parent="." unique_id=816690129]
+offset_right = 1280.0
+offset_bottom = 720.0
+texture = ExtResource("2_ylpcl")
+
+[node name="play" type="Button" parent="." unique_id=1335970877]
+offset_left = 50.0
+offset_top = 550.0
+offset_right = 447.0
+offset_bottom = 683.0
+theme_override_fonts/font = ExtResource("3_ylpcl")
+theme_override_font_sizes/font_size = 50
+text = "KEY_START"
+
+[node name="quit" type="Button" parent="." unique_id=1051634139]
+offset_left = 833.0
+offset_top = 550.0
+offset_right = 1230.0
+offset_bottom = 683.0
+theme_override_fonts/font = ExtResource("3_ylpcl")
+theme_override_font_sizes/font_size = 50
+text = "KEY_MENU_EXIT"
+
+[node name="Label" type="Label" parent="." unique_id=435887374]
+offset_right = 1280.0
+offset_bottom = 213.32501
+theme_override_fonts/font = ExtResource("3_ylpcl")
+theme_override_font_sizes/font_size = 84
+text = "KEY_GAME_TITLE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="store" type="Button" parent="." unique_id=542080906]
+offset_left = 486.0
+offset_top = 550.0
+offset_right = 621.0
+offset_bottom = 683.0
+theme_override_fonts/font = ExtResource("3_ylpcl")
+theme_override_font_sizes/font_size = 22
+text = "KEY_MENU_WEAPONS"
+
+[node name="play3" type="Button" parent="." unique_id=751437680]
+offset_left = 660.0
+offset_top = 550.0
+offset_right = 795.0
+offset_bottom = 683.0
+theme_override_fonts/font = ExtResource("3_ylpcl")
+theme_override_font_sizes/font_size = 22
+text = "KEY_MENU_SKILLS"
+
+[node name="Button" type="Button" parent="." unique_id=2113491797]
+self_modulate = Color(1, 1, 1, 0)
+offset_left = 299.0
+offset_top = -80.0
+offset_right = 483.0
+offset_bottom = -21.0
+
+[node name="Button2" type="Button" parent="." unique_id=792944829]
+modulate = Color(18.892157, 18.892157, 18.892157, 0)
+offset_left = 571.0
+offset_top = 164.0
+offset_right = 765.0
+offset_bottom = 244.0
+
+[node name="LangButton" type="TextureButton" parent="." unique_id=1853720907]
+offset_right = 274.0
+offset_bottom = 215.0
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("4_cx167")
+
+[connection signal="pressed" from="play" to="." method="_on_play_pressed"]
+[connection signal="pressed" from="quit" to="." method="_on_quit_pressed"]
+[connection signal="pressed" from="store" to="." method="_on_store_pressed"]
+[connection signal="pressed" from="play3" to="." method="_on_play_3_pressed"]
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]
